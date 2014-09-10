@@ -1,4 +1,5 @@
-# A new way to demo Crosswalk across platforms
+# A New Way to Demo Crosswalk
+<font size = "2">Demonstrate Crosswalk with comprehensive Web APIs across platforms </font>
 
 Download the latest version of [DemoExpress].
 
