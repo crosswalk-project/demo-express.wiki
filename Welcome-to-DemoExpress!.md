@@ -1,4 +1,4 @@
-# A new way to showcase comprehensive Web API usage in Crosswalk across platforms
+# A new way to demo Crosswalk across platforms
 
 Download the latest version of [DemoExpress].
 
