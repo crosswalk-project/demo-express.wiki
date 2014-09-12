@@ -5,7 +5,7 @@ Demonstrate [Crosswalk](https://crosswalk-project.org/) with comprehensive Web A
 **DemoExpress** is a set of samples to show [Crosswalk](https://crosswalk-project.org/) advantages from comprehensive APIs support, such as W3C standard APIs, embedded APIs, and development based on JQuery and JQuery UI. It shows how to use Web API in Crosswalk application. Some APIs samples are leveraging from W3C.
 
 
-![DemoExpress Homepage](https://github.com/crosswalk-project/demo-express/blob/master/image/homepage.png)
+![DemoExpress Snapshot](https://github.com/crosswalk-project/demo-express/blob/master/image/snapshot.jpg)
 
 
 Get more DemoExpress snapshots [HERE](https://github.com/crosswalk-project/demo-express/tree/master/image).
