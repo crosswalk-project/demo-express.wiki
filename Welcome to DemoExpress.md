@@ -12,3 +12,6 @@ Get more snapshots at https://github.com/crosswalk-project/demo-express/tree/mas
 
 ## Download 
 https://github.com/crosswalk-project/demo-express/releases
+
+## Contact
+Feel free to send us feedback via [crosswalk-help](https://lists.crosswalk-project.org/mailman/listinfo/crosswalk-help) mailing list.
