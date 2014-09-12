@@ -8,7 +8,7 @@ Demonstrate [Crosswalk](https://crosswalk-project.org/) with comprehensive Web A
 ![DemoExpress Homepage](https://github.com/crosswalk-project/demo-express/blob/master/image/homepage.png)
 
 
-Get more DemoExpress [snapshots](https://github.com/crosswalk-project/demo-express/tree/master/image).
+Get more DemoExpress snapshots [HERE](https://github.com/crosswalk-project/demo-express/tree/master/image).
 
 ## Download 
 [v0.1](https://github.com/crosswalk-project/demo-express/releases)
