@@ -12,7 +12,7 @@ Screen Orientation sample:
 ![DemoExpress of ScreenOrientation](https://github.com/crosswalk-project/demo-express/blob/master/image/ScreenOrientation.png)
 
 WebGL sample:
-![DemoExpress of ScreenOrientation](https://github.com/crosswalk-project/demo-express/blob/master/image/WebGL.png)
+![DemoExpress of WebGL](https://github.com/crosswalk-project/demo-express/blob/master/image/WebGL.png)
 
 CSS Animation sample:
 ![DemoExpress of CSSAnimation](https://github.com/crosswalk-project/demo-express/blob/master/image/CSSAnimation.png)
