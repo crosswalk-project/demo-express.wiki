@@ -10,6 +10,13 @@ The initial version of DemoExpress collects most popular Web API samples, see de
 
 Get more DemoExpress snapshots [HERE](https://github.com/crosswalk-project/demo-express/tree/master/image).
 
+## Building
+*Run pack.py to pack DemoExpress package, e.g.:
+*./pack.py -t apk -m embedded -a x86 --tools=$PATH_TO_TOOLS
+*Check full options of pack.py by --help option.
+
+You are ready to install and run DemoExpress(in zip package) on a target device.
+
 ## Download 
 [v0.1](https://github.com/crosswalk-project/demo-express/releases)
 
