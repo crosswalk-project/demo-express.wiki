@@ -18,5 +18,7 @@ Download the latest release based on Crosswalk 10:
 * Android: [apk_x86], [apk_arm], [apk_x86_cordova], [apk_arm_cordova]
 * Tizen: [wgt_x86], [xpk_x86]
 
+View all downloads at [DemoExpress release versions](https://github.com/crosswalk-project/demo-express/releases)
+
 ## Contact
 Feel free to send us feedback via [crosswalk-help](https://lists.crosswalk-project.org/mailman/listinfo/crosswalk-help) mailing list.
