@@ -15,8 +15,8 @@ Follow the instruction to build DemoExpress based on Crosswalk: https://github.c
 
 ## Download 
 Download the latest release based on Crosswalk 10:
-Android: [apk_x86], [apk_arm], [apk_x86_cordova], [apk_arm_cordova]
-Tizen: [wgt_x86], [xpk_x86]
+* Android: [apk_x86], [apk_arm], [apk_x86_cordova], [apk_arm_cordova]
+* Tizen: [wgt_x86], [xpk_x86]
 
 ## Contact
 Feel free to send us feedback via [crosswalk-help](https://lists.crosswalk-project.org/mailman/listinfo/crosswalk-help) mailing list.
