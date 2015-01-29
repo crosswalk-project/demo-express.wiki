@@ -6,7 +6,7 @@
 
 DemoExpress collects most popular Web samples for both Tizen and Android, see detailed sample lists at https://github.com/crosswalk-project/demo-express#introduction 
 
-![DemoExpress Snapshot](https://github.com/crosswalk-project/demo-express/blob/master/image/snapshot.jpg)
+![DemoExpress Snapshot](https://github.com/crosswalk-project/demo-express/blob/master/image/snapshot.png)
 
 Get more DemoExpress snapshots [HERE](https://github.com/crosswalk-project/demo-express/tree/master/image).
 
