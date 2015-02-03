@@ -14,7 +14,7 @@ Get more DemoExpress snapshots [HERE](https://github.com/crosswalk-project/demo-
 Follow the instruction to build DemoExpress based on Crosswalk: https://github.com/crosswalk-project/demo-express#building 
 
 ## Download 
-Download the latest release based on Crosswalk 10 (share mode):
+Download the latest release based on Crosswalk 12 (share mode):
 * Android: [apk_x86](https://github.com/crosswalk-project/demo-express/releases/download/v0.3/demoexpress-v0.3-x86.apk), [apk_arm](https://github.com/crosswalk-project/demo-express/releases/download/v0.3/demoexpress-v0.3-arm.apk), [apk_arm_cordova](https://github.com/crosswalk-project/demo-express/releases/download/v0.3/demoexpress-cordova-v0.3-arm.apk), [apk_x86_cordova](https://github.com/crosswalk-project/demo-express/releases/download/v0.3/demoexpress-cordova-v0.3-x86.apk), [apk_x86_embedding](https://github.com/crosswalk-project/demo-express/releases/download/v0.3/demoexpress-embeddingapi-v0.3-x86.apk), [apk_arm_embedding](https://github.com/crosswalk-project/demo-express/releases/download/v0.3/demoexpress-embeddingapi-v0.3-arm.apk)
 * Tizen: [wgt_x86](https://github.com/crosswalk-project/demo-express/releases/download/v0.3/demoexpress-v0.3-x86.wgt)
  
