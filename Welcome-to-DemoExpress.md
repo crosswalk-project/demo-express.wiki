@@ -1,8 +1,8 @@
 # A New Way to Demo Crosswalk
-**Demonstrate Crosswalk with comprehensive Web APIs across platforms!**
+**Demonstrate Crosswalk Project with comprehensive Web APIs and feature across platforms!**
 
 ## DemoExpress
-**DemoExpress** is a set of samples to show [Crosswalk](https://crosswalk-project.org/) advantages from comprehensive APIs support, such as W3C standard APIs, embedded APIs, and develop based on JQuery and JQuery UI. It's contributed by Crosswalk QA. It shows how to use Web API in Crosswalk application. Some APIs samples are leveraging from W3C.
+**DemoExpress** is a set of samples to show [Crosswalk Project](https://crosswalk-project.org/) advantages from comprehensive Web APIs and runtime feature support, and developed based on JQuery and JQuery UI. It's contributed by Crosswalk Project QA team. Web application developers can easily see and learn how to use Crosswalk Project as a web runtime for Web application development.
 
 DemoExpress collects most popular Web samples for both Tizen and Android, see detailed sample lists at https://github.com/crosswalk-project/demo-express#introduction 
 
