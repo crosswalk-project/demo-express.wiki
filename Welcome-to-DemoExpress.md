@@ -6,7 +6,7 @@
 
 DemoExpress collects most popular Web samples for both Tizen and Android, see detailed sample lists at https://github.com/crosswalk-project/demo-express#introduction 
 
-![DemoExpress Snapshot](https://github.com/crosswalk-project/demo-express/blob/master/image/snapshot.png)
+![DemoExpress Snapshot](https://github.com/crosswalk-project/demo-express/blob/master/image/DemoEx-snapshot.png)
 
 Get more DemoExpress snapshots [HERE](https://github.com/crosswalk-project/demo-express/tree/master/image).
 
@@ -14,11 +14,7 @@ Get more DemoExpress snapshots [HERE](https://github.com/crosswalk-project/demo-
 Follow the instruction to build DemoExpress based on Crosswalk: https://github.com/crosswalk-project/demo-express#building 
 
 ## Download 
-Download the latest release based on Crosswalk 12 (share mode):
-* Android: [apk_x86](https://github.com/crosswalk-project/demo-express/releases/download/v0.3/demoexpress-v0.3-x86.apk), [apk_arm](https://github.com/crosswalk-project/demo-express/releases/download/v0.3/demoexpress-v0.3-arm.apk), [apk_arm_cordova](https://github.com/crosswalk-project/demo-express/releases/download/v0.3/demoexpress-cordova-v0.3-arm.apk), [apk_x86_cordova](https://github.com/crosswalk-project/demo-express/releases/download/v0.3/demoexpress-cordova-v0.3-x86.apk), [apk_x86_embedding](https://github.com/crosswalk-project/demo-express/releases/download/v0.3/demoexpress-embeddingapi-v0.3-x86.apk), [apk_arm_embedding](https://github.com/crosswalk-project/demo-express/releases/download/v0.3/demoexpress-embeddingapi-v0.3-arm.apk)
-* Tizen: [wgt_x86](https://github.com/crosswalk-project/demo-express/releases/download/v0.3/demoexpress-v0.3-x86.wgt)
- 
-View all downloads at [DemoExpress release versions](https://github.com/crosswalk-project/demo-express/releases/latest)
+Download the latest release at [DemoExpress release versions](https://github.com/crosswalk-project/demo-express/releases/latest)
 
 ## Contact
 Feel free to send us feedback via [crosswalk-help](https://lists.crosswalk-project.org/mailman/listinfo/crosswalk-help) mailing list.
