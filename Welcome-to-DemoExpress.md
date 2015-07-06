@@ -1,4 +1,4 @@
-# A New Way to Demo Crosswalk
+# A New Way to Demo Crosswalk Project
 **Demonstrate Crosswalk Project with comprehensive Web APIs and feature across platforms!**
 
 ## DemoExpress
